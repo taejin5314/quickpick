@@ -15,7 +15,12 @@
     },
     "android": {
       "package": "com.quickpick.app",
-      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
     },
     "plugins": [
       "expo-font",
@@ -25,6 +30,11 @@
           "locationWhenInUsePermission": "QuickPick uses your location to find restaurants near you."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c692bec4-b4ba-459c-b63e-bee7ff7bb8d4"
+      }
+    }
   }
 }
